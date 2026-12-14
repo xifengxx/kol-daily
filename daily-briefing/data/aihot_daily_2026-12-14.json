@@ -1,0 +1,75 @@
+{
+  "target_date": "2026-12-14",
+  "generated_at": "2026-12-14T08:30:12+08:00",
+  "modules": {
+    "aihot_daily": {
+      "status": "ok",
+      "source": "AIHOT https://aihot.news/api/v1/dailies/2026-12-14",
+      "detail": null,
+      "data": {
+        "report_date": "2026-12-14",
+        "generated_at_source": "2026-12-14T00:00:00.523Z",
+        "window_start": "2026-12-13T00:00:00.000Z",
+        "window_end": "2026-12-14T00:00:00.000Z",
+        "schema_version": 1,
+        "source_url": "https://aihot.news/daily/2026-12-14",
+        "attribution": {
+          "name": "AIHOT",
+          "url": "https://aihot.news/daily/2026-12-14"
+        },
+        "section_count": 2,
+        "item_count": 2,
+        "lead_present": true,
+        "flashes_count": 1,
+        "sections": [
+          {
+            "label": "产品发布/更新",
+            "items": [
+              {
+                "item_id": "ow10kqsgafqdww9560hrxw1dj",
+                "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+                "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。",
+                "summary_len": 201,
+                "source_name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+                "link_aihot": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+                "link_original": "https://x.com/adocomplete/status/2132219006992142626",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj"
+                }
+              }
+            ]
+          },
+          {
+            "label": "行业动态",
+            "items": [
+              {
+                "item_id": "x0elp4jpmq1w5lgk4dchajgeh",
+                "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+                "summary": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
+                "summary_len": 90,
+                "source_name": "The Decoder：AI News（RSS）",
+                "link_aihot": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh",
+                "link_original": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh"
+                }
+              }
+            ]
+          }
+        ],
+        "item_index": {
+          "ow10kqsgafqdww9560hrxw1dj": {
+            "section_label": "产品发布/更新",
+            "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx"
+          },
+          "x0elp4jpmq1w5lgk4dchajgeh": {
+            "section_label": "行业动态",
+            "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境"
+          }
+        }
+      }
+    }
+  }
+}
