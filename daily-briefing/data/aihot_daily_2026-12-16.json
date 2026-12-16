@@ -1,0 +1,255 @@
+{
+  "target_date": "2026-12-16",
+  "generated_at": "2026-12-16T08:30:15+08:00",
+  "modules": {
+    "aihot_daily": {
+      "status": "ok",
+      "source": "AIHOT https://aihot.news/api/v1/dailies/2026-12-16",
+      "detail": null,
+      "data": {
+        "report_date": "2026-12-16",
+        "generated_at_source": "2026-12-16T00:00:00.484Z",
+        "window_start": "2026-12-15T00:00:00.000Z",
+        "window_end": "2026-12-16T00:00:00.000Z",
+        "schema_version": 1,
+        "source_url": "https://aihot.news/daily/2026-12-16",
+        "attribution": {
+          "name": "AIHOT",
+          "url": "https://aihot.news/daily/2026-12-16"
+        },
+        "section_count": 4,
+        "item_count": 12,
+        "lead_present": true,
+        "flashes_count": 10,
+        "sections": [
+          {
+            "label": "模型发布/更新",
+            "items": [
+              {
+                "item_id": "ssgeznz3f2afa7a2dpstpjgmd",
+                "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
+                "summary": "Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。",
+                "summary_len": 132,
+                "source_name": "Google Blog：AI（RSS）",
+                "link_aihot": "https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd",
+                "link_original": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd"
+                }
+              },
+              {
+                "item_id": "vbj99a725hztidz61bhr44jg9",
+                "title": "Google DeepMind 发布 Gemini Decision 2 决策模型",
+                "summary": "Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。",
+                "summary_len": 124,
+                "source_name": "Google DeepMind：Blog（RSS）",
+                "link_aihot": "https://aihot.news/items/vbj99a725hztidz61bhr44jg9",
+                "link_original": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/vbj99a725hztidz61bhr44jg9"
+                }
+              },
+              {
+                "item_id": "xaqp50jp6faxjsypexkf1kgu5",
+                "title": "NVIDIA 发布 Nemotron 3.5 Decision：面向 AI 智能体的 8B 决策模型",
+                "summary": "NVIDIA 发布开放可定制的 8B 决策模型 Nemotron 3.5 Decision，输入状态、问题和选项后直接输出各选项概率，不生成文本。该模型在 Decision Index 上单卡中位延迟约 18 ms，为 5B–10B 参数模型中最快，并支持 fast 与 accurate 两种模式。",
+                "summary_len": 150,
+                "source_name": "NVIDIA Technical Blog：Agentic AI / Generative AI",
+                "link_aihot": "https://aihot.news/items/xaqp50jp6faxjsypexkf1kgu5",
+                "link_original": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/xaqp50jp6faxjsypexkf1kgu5"
+                }
+              }
+            ]
+          },
+          {
+            "label": "产品发布/更新",
+            "items": [
+              {
+                "item_id": "inij3vlwkdlc1khqurrpj9uc1",
+                "title": "WorkBuddy 现已支持体验 GPT-6.3 Astra",
+                "summary": "WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra，并建议从一直卡在「快完成」状态的项目开始试用。其引用的 OpenAI 内容称 GPT-6.3 Astra 在编码、视觉设计和专业工作方面设定前沿水平，并面向 Plus、Pro、Business 用户在同等套餐下提供比 GPT-6.2 Astra 多 3 倍的用量。",
+                "summary_len": 181,
+                "source_name": "X：Tencent WorkBuddy (@WorkBuddy_AI)",
+                "link_aihot": "https://aihot.news/items/inij3vlwkdlc1khqurrpj9uc1",
+                "link_original": "https://x.com/WorkBuddy_AI/status/2132880959481803040",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/inij3vlwkdlc1khqurrpj9uc1"
+                }
+              },
+              {
+                "item_id": "eh0iexf5y3vo9ix7gvnu7ulle",
+                "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
+                "summary": "OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。",
+                "summary_len": 78,
+                "source_name": "Latent Space（RSS）",
+                "link_aihot": "https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle",
+                "link_original": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle"
+                }
+              },
+              {
+                "item_id": "i61lr1grz1yxgikhrvdru95ba",
+                "title": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
+                "summary": "Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。",
+                "summary_len": 140,
+                "source_name": "Sakana AI：Blog（网页）",
+                "link_aihot": "https://aihot.news/items/i61lr1grz1yxgikhrvdru95ba",
+                "link_original": "https://sakana.ai/sakana-code-release/",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/i61lr1grz1yxgikhrvdru95ba"
+                }
+              }
+            ]
+          },
+          {
+            "label": "行业动态",
+            "items": [
+              {
+                "item_id": "u049f52f35npz4qf4469ag7ts",
+                "title": "Anthropic 联合 OpenAI 与 Meta 披露破坏利用 Claude 的对俄欺骗性招募行动 GTG-23003",
+                "summary": "Anthropic 发布报告披露，2026 年 9 月其系统发现至少 12 个账号利用 Claude 支持一场招募外国公民加入俄罗斯武装部队的行动，幕后为莫斯科一家软件公司，团队至少 52 人。",
+                "summary_len": 97,
+                "source_name": "Anthropic：Newsroom（网页）",
+                "link_aihot": "https://aihot.news/items/u049f52f35npz4qf4469ag7ts",
+                "link_original": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/u049f52f35npz4qf4469ag7ts"
+                }
+              },
+              {
+                "item_id": "f2jls7x5b06no75au1d7qedp3",
+                "title": "Nvidia 据报道暂停向中国出口部分 AI 芯片",
+                "summary": "据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。",
+                "summary_len": 114,
+                "source_name": "TechCrunch：AI（RSS）",
+                "link_aihot": "https://aihot.news/items/f2jls7x5b06no75au1d7qedp3",
+                "link_original": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/f2jls7x5b06no75au1d7qedp3"
+                }
+              },
+              {
+                "item_id": "dtz3ls0zx7x4abl1gnr76hhs3",
+                "title": "千问随 Apple 智能在中国正式上线，用户可经 Siri 调用",
+                "summary": "12月15日 Apple 智能在中国正式上线，支持符合条件的 iPhone、iPad 和 Mac 机型，用户可通过 Siri 调用阿里巴巴千问提问并直接获取答案，也可通过视觉智能询问照片或眼前物品相关问题。用户在系统设置中启用千问后可用已有账户或“通过 Apple 登录”，系统发送问题、照片或文档前会先征得同意；写作工具支持起草文字和生成图片，点击回答中的千问图标可在千问 App 继续对话。",
+                "summary_len": 197,
+                "source_name": "公众号：千问APP（阿里）",
+                "link_aihot": "https://aihot.news/items/dtz3ls0zx7x4abl1gnr76hhs3",
+                "link_original": "https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/dtz3ls0zx7x4abl1gnr76hhs3"
+                }
+              },
+              {
+                "item_id": "j8m8lgrm1pi0vwiutogf072bz",
+                "title": "开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭",
+                "summary": "软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。",
+                "summary_len": 120,
+                "source_name": "The Decoder：AI News（RSS）",
+                "link_aihot": "https://aihot.news/items/j8m8lgrm1pi0vwiutogf072bz",
+                "link_original": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/j8m8lgrm1pi0vwiutogf072bz"
+                }
+              }
+            ]
+          },
+          {
+            "label": "论文研究",
+            "items": [
+              {
+                "item_id": "bv46ydj3kaw23qpp6k5zebenc",
+                "title": "Anthropic 发布智能体团队规模化研究报告",
+                "summary": "Anthropic 发布关于规模化智能体团队的研究长文，称截至 2026 年 10 月内部平台约有 43,000 个智能体同时运行，远超约 5,300 名员工，约四分之三的智能体以 10 个以上的团队协作。",
+                "summary_len": 103,
+                "source_name": "Anthropic：The Institute（旗舰研究长文 · 网页）",
+                "link_aihot": "https://aihot.news/items/bv46ydj3kaw23qpp6k5zebenc",
+                "link_original": "https://www.anthropic.com/institute/scaling-agents",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/bv46ydj3kaw23qpp6k5zebenc"
+                }
+              },
+              {
+                "item_id": "e0loonoj1hlq2nooy5e5v9319",
+                "title": "OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行",
+                "summary": "OpenAI 描述了一种新的利用技术“动态怪机编程”：让模型在漏洞利用运行期间读取目标的实时堆内存状态并动态定制 payload 与利用路径。在针对 NGINX HTTP/2 漏洞的高负载测试中，硬编码利用脚本每次都停止，而使用 GPT‑6 Cyber 的智能体利用在同样条件下每次都实现代码执行，还能在运行时判断 AVX-512 支持。",
+                "summary_len": 169,
+                "source_name": "OpenAI 官网动态",
+                "link_aihot": "https://aihot.news/items/e0loonoj1hlq2nooy5e5v9319",
+                "link_original": "https://openai.com/index/dynamic-weird-machine-programming",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/e0loonoj1hlq2nooy5e5v9319"
+                }
+              }
+            ]
+          }
+        ],
+        "item_index": {
+          "ssgeznz3f2afa7a2dpstpjgmd": {
+            "section_label": "模型发布/更新",
+            "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作"
+          },
+          "vbj99a725hztidz61bhr44jg9": {
+            "section_label": "模型发布/更新",
+            "title": "Google DeepMind 发布 Gemini Decision 2 决策模型"
+          },
+          "xaqp50jp6faxjsypexkf1kgu5": {
+            "section_label": "模型发布/更新",
+            "title": "NVIDIA 发布 Nemotron 3.5 Decision：面向 AI 智能体的 8B 决策模型"
+          },
+          "inij3vlwkdlc1khqurrpj9uc1": {
+            "section_label": "产品发布/更新",
+            "title": "WorkBuddy 现已支持体验 GPT-6.3 Astra"
+          },
+          "eh0iexf5y3vo9ix7gvnu7ulle": {
+            "section_label": "产品发布/更新",
+            "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍"
+          },
+          "i61lr1grz1yxgikhrvdru95ba": {
+            "section_label": "产品发布/更新",
+            "title": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型"
+          },
+          "u049f52f35npz4qf4469ag7ts": {
+            "section_label": "行业动态",
+            "title": "Anthropic 联合 OpenAI 与 Meta 披露破坏利用 Claude 的对俄欺骗性招募行动 GTG-23003"
+          },
+          "f2jls7x5b06no75au1d7qedp3": {
+            "section_label": "行业动态",
+            "title": "Nvidia 据报道暂停向中国出口部分 AI 芯片"
+          },
+          "dtz3ls0zx7x4abl1gnr76hhs3": {
+            "section_label": "行业动态",
+            "title": "千问随 Apple 智能在中国正式上线，用户可经 Siri 调用"
+          },
+          "j8m8lgrm1pi0vwiutogf072bz": {
+            "section_label": "行业动态",
+            "title": "开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭"
+          },
+          "bv46ydj3kaw23qpp6k5zebenc": {
+            "section_label": "论文研究",
+            "title": "Anthropic 发布智能体团队规模化研究报告"
+          },
+          "e0loonoj1hlq2nooy5e5v9319": {
+            "section_label": "论文研究",
+            "title": "OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行"
+          }
+        }
+      }
+    }
+  }
+}
