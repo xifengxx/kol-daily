@@ -1,0 +1,255 @@
+{
+  "target_date": "2026-12-18",
+  "generated_at": "2026-12-18T08:30:14+08:00",
+  "modules": {
+    "aihot_daily": {
+      "status": "ok",
+      "source": "AIHOT https://aihot.news/api/v1/dailies/2026-12-18",
+      "detail": null,
+      "data": {
+        "report_date": "2026-12-18",
+        "generated_at_source": "2026-12-18T00:00:00.540Z",
+        "window_start": "2026-12-17T00:00:00.000Z",
+        "window_end": "2026-12-18T00:00:00.000Z",
+        "schema_version": 1,
+        "source_url": "https://aihot.news/daily/2026-12-18",
+        "attribution": {
+          "name": "AIHOT",
+          "url": "https://aihot.news/daily/2026-12-18"
+        },
+        "section_count": 4,
+        "item_count": 12,
+        "lead_present": true,
+        "flashes_count": 10,
+        "sections": [
+          {
+            "label": "模型发布/更新",
+            "items": [
+              {
+                "item_id": "bjcwenk1d25weuy0sk1948562",
+                "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源",
+                "summary": "Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。",
+                "summary_len": 167,
+                "source_name": "Mistral AI：News（网页）",
+                "link_aihot": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562",
+                "link_original": "https://mistral.ai/news/mistral-5/",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562"
+                }
+              },
+              {
+                "item_id": "kx01o941ddigcat4ktxoam38c",
+                "title": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用",
+                "summary": "Meta 发布语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体的流畅对话，已接入 Muse 并通过 Meta Model API、LiveKit 和 Pipecat 开放给开发者。",
+                "summary_len": 105,
+                "source_name": "Meta AI：Research Blog（网页）",
+                "link_aihot": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c",
+                "link_original": "https://research.meta.ai/blog/muse-realtime-voice",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c"
+                }
+              },
+              {
+                "item_id": "pj7w0v8repoo9z0p9d5oa9jw1",
+                "title": "腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型",
+                "summary": "腾讯混元发布 Hy Image3.5 正式版，相比 9 月的 preview 版提升了文生图与图生图的可控性、一致性和图像质量，新增视觉指代、透明图生成和组图生成功能，并支持更多小语种。腾讯云 API 生成 2K 图像定价为中国 0.2 元/张、国际 0.032USD/张；官方同时表示该模型在指令遵循和画面美感方面与 GPT-Image 2.6-sunburst-max 仍有差距。",
+                "summary_len": 192,
+                "source_name": "腾讯混元：Research（API）",
+                "link_aihot": "https://aihot.news/items/pj7w0v8repoo9z0p9d5oa9jw1",
+                "link_original": "https://hunyuan.tencent.com/research/100154?langVersion=zh",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/pj7w0v8repoo9z0p9d5oa9jw1"
+                }
+              },
+              {
+                "item_id": "tv5vn7rq37oez6a83ntirjoms",
+                "title": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一",
+                "summary": "Artificial Analysis 报告 Meta 的 Muse Video 2 在其六个视频榜单中的五个排名第一，Text to Video with audio 超过次优模型 50 Elo 以上。",
+                "summary_len": 102,
+                "source_name": "X：Artificial Analysis (@ArtificialAnlys)",
+                "link_aihot": "https://aihot.news/items/tv5vn7rq37oez6a83ntirjoms",
+                "link_original": "https://x.com/ArtificialAnlys/status/2133359406905761985",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/tv5vn7rq37oez6a83ntirjoms"
+                }
+              }
+            ]
+          },
+          {
+            "label": "产品发布/更新",
+            "items": [
+              {
+                "item_id": "r3mkxwa60l7tzy94mmkxcytar",
+                "title": "Thinking Machines Lab 发布实时交互模型 Inkling Interaction",
+                "summary": "Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。",
+                "summary_len": 109,
+                "source_name": "Thinking Machines Lab：News（网页）",
+                "link_aihot": "https://aihot.news/items/r3mkxwa60l7tzy94mmkxcytar",
+                "link_original": "https://thinkingmachines.ai/news/inkling-interaction/",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/r3mkxwa60l7tzy94mmkxcytar"
+                }
+              },
+              {
+                "item_id": "dyukb1psc5lgjgcgnhrksafx2",
+                "title": "Vercel AI Gateway 上线 Google Gemini Live 1 与 Gemini Live Duplex 1",
+                "summary": "Vercel 宣布 Google 的 Gemini Live 1 和 Gemini Live Duplex 1 已在 AI Gateway 上线，两款均为实时音视频对话模型，支持超过 2,000 个表现力语音、摄像头和屏幕理解、自动隐式上下文缓存、Google Search grounding 和 SynthID 音频水印。",
+                "summary_len": 163,
+                "source_name": "Vercel AI 动态",
+                "link_aihot": "https://aihot.news/items/dyukb1psc5lgjgcgnhrksafx2",
+                "link_original": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/dyukb1psc5lgjgcgnhrksafx2"
+                }
+              },
+              {
+                "item_id": "n6v3xarvnu83c2ls1f7fvkutl",
+                "title": "Factory 在 Workstreams 中推出自主多智能体研究功能 Autoresearch",
+                "summary": "Factory 在 Workstreams 中推出 Autoresearch，一个面向自主多智能体研究的系统，通过 orchestrator 拆分任务、并行验证假设并管理预算。",
+                "summary_len": 88,
+                "source_name": "Factory 研究 / 产品（RSS）",
+                "link_aihot": "https://aihot.news/items/n6v3xarvnu83c2ls1f7fvkutl",
+                "link_original": "https://factory.com/news/autoresearch",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/n6v3xarvnu83c2ls1f7fvkutl"
+                }
+              }
+            ]
+          },
+          {
+            "label": "行业动态",
+            "items": [
+              {
+                "item_id": "cuyobrnr0tj0xwvixkqnaupvn",
+                "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+                "summary": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。",
+                "summary_len": 181,
+                "source_name": "X：Dario Amodei (@DarioAmodei)",
+                "link_aihot": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+                "link_original": "https://x.com/DarioAmodei/status/2133656852638634030",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn"
+                }
+              },
+              {
+                "item_id": "xwq8fr25f0xg85saouk7kjzzx",
+                "title": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证",
+                "summary": "参议院银行委员会两党领导人致信要求 Nvidia 董事长 Harvey Jones 及国家安全委员会成员明年 1 月出席公开听证，就其先进 AI 芯片被走私流入中国的指控作证，若拒绝将发传票强制到庭。",
+                "summary_len": 100,
+                "source_name": "TechCrunch：AI（RSS）",
+                "link_aihot": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx",
+                "link_original": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx"
+                }
+              },
+              {
+                "item_id": "xqoqgfsws929v0tsa08ptujm6",
+                "title": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责",
+                "summary": "MIT 数学家 Andrew Sutherland 独立验证了 Anthropic 数学家 Levent Alpöge 及匿名同事借助 Claude 完成的 41 项数学命题证明，涉及 abc 猜想、扩展黎曼猜想、Vojta 猜想等，15 个 Lean 工程共 14577554 行代码，全部通过 Lean 内核及多个独立检查器验证。",
+                "summary_len": 167,
+                "source_name": "IT之家·人工智能",
+                "link_aihot": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6",
+                "link_original": "https://www.ithome.com/1/043/583.htm",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6"
+                }
+              },
+              {
+                "item_id": "txs8eb9is1enjhuvsg45gpuht",
+                "title": "报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道",
+                "summary": "据 CBS News 审阅的外交电报，调查人员在 18 个月内记录了至少 12 亿美元芯片经台湾周边网络走私至中国，其中包括被全面禁运的 Nvidia Blackwell Ultra 处理器，交易商使用空壳公司、多层中间商和伪造数据中心货运文件规避管制。",
+                "summary_len": 127,
+                "source_name": "The Decoder：AI News（RSS）",
+                "link_aihot": "https://aihot.news/items/txs8eb9is1enjhuvsg45gpuht",
+                "link_original": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/txs8eb9is1enjhuvsg45gpuht"
+                }
+              }
+            ]
+          },
+          {
+            "label": "论文研究",
+            "items": [
+              {
+                "item_id": "jdqlqh03jora0d8chn1na926q",
+                "title": "Anthropic 发布 Claude Conjectures：Claude 智能体产出数百条生物学猜想并开放目录",
+                "summary": "Anthropic 发布 Claude Conjectures，其分子生物学团队与数千个 Claude 智能体协作，从公开基因组与蛋白质数据中做出数万个候选发现，并精选数百条猜想开放成目录，供研究者查看证据并开展验证。",
+                "summary_len": 109,
+                "source_name": "Anthropic：Newsroom（网页）",
+                "link_aihot": "https://aihot.news/items/jdqlqh03jora0d8chn1na926q",
+                "link_original": "https://www.anthropic.com/conjectures",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/jdqlqh03jora0d8chn1na926q"
+                }
+              }
+            ]
+          }
+        ],
+        "item_index": {
+          "bjcwenk1d25weuy0sk1948562": {
+            "section_label": "模型发布/更新",
+            "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源"
+          },
+          "kx01o941ddigcat4ktxoam38c": {
+            "section_label": "模型发布/更新",
+            "title": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用"
+          },
+          "pj7w0v8repoo9z0p9d5oa9jw1": {
+            "section_label": "模型发布/更新",
+            "title": "腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型"
+          },
+          "tv5vn7rq37oez6a83ntirjoms": {
+            "section_label": "模型发布/更新",
+            "title": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一"
+          },
+          "r3mkxwa60l7tzy94mmkxcytar": {
+            "section_label": "产品发布/更新",
+            "title": "Thinking Machines Lab 发布实时交互模型 Inkling Interaction"
+          },
+          "dyukb1psc5lgjgcgnhrksafx2": {
+            "section_label": "产品发布/更新",
+            "title": "Vercel AI Gateway 上线 Google Gemini Live 1 与 Gemini Live Duplex 1"
+          },
+          "n6v3xarvnu83c2ls1f7fvkutl": {
+            "section_label": "产品发布/更新",
+            "title": "Factory 在 Workstreams 中推出自主多智能体研究功能 Autoresearch"
+          },
+          "cuyobrnr0tj0xwvixkqnaupvn": {
+            "section_label": "行业动态",
+            "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想"
+          },
+          "xwq8fr25f0xg85saouk7kjzzx": {
+            "section_label": "行业动态",
+            "title": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证"
+          },
+          "xqoqgfsws929v0tsa08ptujm6": {
+            "section_label": "行业动态",
+            "title": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责"
+          },
+          "txs8eb9is1enjhuvsg45gpuht": {
+            "section_label": "行业动态",
+            "title": "报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道"
+          },
+          "jdqlqh03jora0d8chn1na926q": {
+            "section_label": "论文研究",
+            "title": "Anthropic 发布 Claude Conjectures：Claude 智能体产出数百条生物学猜想并开放目录"
+          }
+        }
+      }
+    }
+  }
+}
