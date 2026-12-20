@@ -36,20 +36,39 @@ def die(msg):
 
 def parse_report(md):
     """抽出每条：标题 / 源站摘要 / 我的点评。"""
-    items, cur, sections = [], None, 0
+    items, cur, sections, in_summary = [], None, 0, False
+    pending_blank = 0
     for line in md.splitlines():
         if line.startswith("## "):
             sections += 1
+            in_summary = False
+            pending_blank = 0
         elif line.startswith("### "):
             if cur:
                 items.append(cur)
             cur = {"title": line[4:].strip(), "summary": None, "comment": None}
+            in_summary = False
+            pending_blank = 0
         elif cur is not None:
             if line.startswith("**源站摘要**："):
                 cur["summary"] = line[len("**源站摘要**："):].strip()
+                in_summary = True
+                pending_blank = 0
             elif line.startswith("**我的点评**："):
                 raw = line[len("**我的点评**："):].strip()
                 cur["comment"] = CONF_SUFFIX.sub("", raw).strip()
+                in_summary = False
+                pending_blank = 0
+            elif line.startswith("**来源**："):
+                in_summary = False
+                pending_blank = 0
+            elif in_summary:
+                # 源站摘要可能含空行分段（render 原样保留换行）
+                if line == "":
+                    pending_blank += 1
+                else:
+                    cur["summary"] += "\n" * (pending_blank + 1) + line
+                    pending_blank = 0
     if cur:
         items.append(cur)
     return items, sections
