@@ -1,0 +1,75 @@
+{
+  "target_date": "2026-12-27",
+  "generated_at": "2026-12-27T08:30:14+08:00",
+  "modules": {
+    "aihot_daily": {
+      "status": "ok",
+      "source": "AIHOT https://aihot.news/api/v1/dailies/2026-12-27",
+      "detail": null,
+      "data": {
+        "report_date": "2026-12-27",
+        "generated_at_source": "2026-12-27T00:00:00.301Z",
+        "window_start": "2026-12-26T00:00:00.000Z",
+        "window_end": "2026-12-27T00:00:00.000Z",
+        "schema_version": 1,
+        "source_url": "https://aihot.news/daily/2026-12-27",
+        "attribution": {
+          "name": "AIHOT",
+          "url": "https://aihot.news/daily/2026-12-27"
+        },
+        "section_count": 2,
+        "item_count": 2,
+        "lead_present": true,
+        "flashes_count": 0,
+        "sections": [
+          {
+            "label": "模型发布/更新",
+            "items": [
+              {
+                "item_id": "qcsp74eyqq8qx2fomz2ixaruq",
+                "title": "蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
+                "summary": "蚂蚁百灵正式发布并开源多模态模型 Ling-3.3-flash，支持原生 1M Token 上下文，总参数约 560B、激活参数约 25B。",
+                "summary_len": 70,
+                "source_name": "蚂蚁百灵：Developer Blog（网页）",
+                "link_aihot": "https://aihot.news/items/qcsp74eyqq8qx2fomz2ixaruq",
+                "link_original": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/qcsp74eyqq8qx2fomz2ixaruq"
+                }
+              }
+            ]
+          },
+          {
+            "label": "技巧与观点",
+            "items": [
+              {
+                "item_id": "nczv80kvj37s3kd3smmzp4cq9",
+                "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
+                "summary": "Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技巧，并附可直接复制的提示词片段，面向桌面端和云端使用场景。核心建议包括教会 Claude 启动和测试应用并写成 skill、把\"修一个 bug\"升级为完整目标、让 Claude 在动手前先向你提问、用第二个独立子智能体反驳结论、以及完成前先让 Claude 说明哪些改动最难回滚。",
+                "summary_len": 186,
+                "source_name": "X：Addy Osmani (@addyosmani)",
+                "link_aihot": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9",
+                "link_original": "https://x.com/addyosmani/status/2136723307953262903",
+                "attribution": {
+                  "name": "AIHOT",
+                  "url": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9"
+                }
+              }
+            ]
+          }
+        ],
+        "item_index": {
+          "qcsp74eyqq8qx2fomz2ixaruq": {
+            "section_label": "模型发布/更新",
+            "title": "蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41"
+          },
+          "nczv80kvj37s3kd3smmzp4cq9": {
+            "section_label": "技巧与观点",
+            "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧"
+          }
+        }
+      }
+    }
+  }
+}
